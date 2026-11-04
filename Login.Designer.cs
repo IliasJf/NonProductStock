@@ -136,7 +136,7 @@ namespace NonProductStock
             this.label2.Name = "label2";
             this.label2.Size = new System.Drawing.Size(119, 23);
             this.label2.TabIndex = 2;
-            this.label2.Text = "Passoword:";
+            this.label2.Text = "Password:";
             // 
             // panel2
             // 

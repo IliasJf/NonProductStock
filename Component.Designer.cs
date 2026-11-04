@@ -497,7 +497,7 @@ namespace NonProductStock
             this.label5.Name = "label5";
             this.label5.Size = new System.Drawing.Size(87, 17);
             this.label5.TabIndex = 3;
-            this.label5.Text = "Unite price";
+            this.label5.Text = "Unit price";
             // 
             // label4
             // 

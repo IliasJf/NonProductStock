@@ -306,7 +306,7 @@ namespace NonProductStock
             this.label6.Name = "label6";
             this.label6.Size = new System.Drawing.Size(92, 17);
             this.label6.TabIndex = 4;
-            this.label6.Text = "Recipent ID";
+            this.label6.Text = "Recipient ID";
             // 
             // label5
             // 
