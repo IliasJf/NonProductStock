@@ -76,7 +76,11 @@
     <Compile Include="Operations.Designer.cs">
       <DependentUpon>Operations.cs</DependentUpon>
     </Compile>
+    <Compile Include="PasswordForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
     <Compile Include="Program.cs" />
+    <Compile Include="Security.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
     <Compile Include="Shortage.cs">
       <SubType>Form</SubType>

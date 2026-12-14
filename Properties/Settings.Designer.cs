@@ -26,18 +26,7 @@ namespace NonProductStock.Properties {
         [global::System.Configuration.ApplicationScopedSettingAttribute()]
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
         [global::System.Configuration.SpecialSettingAttribute(global::System.Configuration.SpecialSetting.ConnectionString)]
-        [global::System.Configuration.DefaultSettingValueAttribute("Data Source=DESKTOP-OT3SR5O\\SQLEXPRESS;Initial Catalog=EntrepriseVoiture;Integrat" +
-            "ed Security=True")]
-        public string EntrepriseVoitureConnectionString {
-            get {
-                return ((string)(this["EntrepriseVoitureConnectionString"]));
-            }
-        }
-        
-        [global::System.Configuration.ApplicationScopedSettingAttribute()]
-        [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
-        [global::System.Configuration.SpecialSettingAttribute(global::System.Configuration.SpecialSetting.ConnectionString)]
-        [global::System.Configuration.DefaultSettingValueAttribute("Data Source=DESKTOP-OT3SR5O\\SQLEXPRESS;Initial Catalog=NonProductManager;Integrat" +
+        [global::System.Configuration.DefaultSettingValueAttribute("Data Source=(LocalDB)\\MSSQLLocalDB;Initial Catalog=NonProductManager;Integrat" +
             "ed Security=True")]
         public string NonProductManagerConnectionString {
             get {

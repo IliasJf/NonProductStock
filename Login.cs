@@ -13,12 +13,24 @@ namespace NonProductStock
 {
     public partial class Login : Form
     {
-        NonProductDataContext db = new NonProductDataContext();
-
         public Login()
         {
             InitializeComponent();
             Region = System.Drawing.Region.FromHrgn(CreateRoundRectRgn(0, 0, Width, Height, 30, 30));
+            var changePassword = new LinkLabel
+            {
+                Text = "Change password",
+                AutoSize = false,
+                TextAlign = ContentAlignment.MiddleCenter,
+                Location = new Point(btnLog.Left, btnLog.Bottom + 6),
+                Size = new Size(btnLog.Width, 22),
+            };
+            changePassword.LinkClicked += (s, e) =>
+            {
+                using (var form = new PasswordForm(false))
+                    form.ShowDialog(this);
+            };
+            btnLog.Parent.Controls.Add(changePassword);
         }
         [DllImport("Gdi32.dll", EntryPoint = "CreateRoundRectRgn")]
 
@@ -36,8 +48,12 @@ namespace NonProductStock
         {
             try
             {
-                var req = db.Users.FirstOrDefault(x => x.username == txtUSERNAME.Text&&x.password==txtPASS.Text);
-                if (req == null) throw new Exception("Username/Password is incorrect.");
+                // Compares against a salted hash; an old plain-text password is upgraded here.
+                if (!Accounts.SignIn(txtUSERNAME.Text, txtPASS.Text))
+                {
+                    txtPASS.Text = "";
+                    throw new Exception("Username/Password is incorrect.");
+                }
                 this.Hide();
                 Home h = new Home();
                 h.ShowDialog();
